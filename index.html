@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abubakar Gaming PC</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #575757;
+    }
+    section {
+      padding: 20px;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .product {
+      background-color: white;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      width: calc(33% - 20px);
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+    @media(max-width: 768px){
+      .product { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Abubakar Gaming PC</h1>
+    <p>Gaming PCs, Components & Custom Builds</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Support</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Featured Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Gaming PC">
+        <h3>Ryzen 5 Gaming PC</h3>
+        <p>16GB RAM, 512GB SSD, GTX 1660</p>
+        <p><strong>₹49,999</strong></p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Gaming PC">
+        <h3>Intel i5 RTX Build</h3>
+        <p>16GB RAM, 1TB SSD, RTX 3060</p>
+        <p><strong>₹72,999</strong></p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Gaming PC">
+        <h3>Budget Gamer Pack</h3>
+        <p>8GB RAM, 256GB SSD, GT 1030</p>
+        <p><strong>₹29,999</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Abubakar Gaming PC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
